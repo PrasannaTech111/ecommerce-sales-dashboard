@@ -1,0 +1,401 @@
+customer_id,customer_name,city,state
+1,Reyansh Verma,Lucknow,Uttar Pradesh
+2,Krishna Gupta,Mumbai,Maharashtra
+3,Krishna Verma,Delhi,Delhi
+4,Ishaan Singh,Kolkata,West Bengal
+5,Sai Nair,Pune,Maharashtra
+6,Reyansh Gupta,Pune,Maharashtra
+7,Ishita Patel,Delhi,Delhi
+8,Krishna Patel,Jaipur,Rajasthan
+9,Saanvi Gupta,Ahmedabad,Gujarat
+10,Krishna Nair,Jaipur,Rajasthan
+11,Krishna Sharma,Mumbai,Maharashtra
+12,Saanvi Gupta,Pune,Maharashtra
+13,Reyansh Mehta,Delhi,Delhi
+14,Reyansh Singh,Pune,Maharashtra
+15,Myra Patel,Kolkata,West Bengal
+16,Arjun Reddy,Chennai,Tamil Nadu
+17,Navya Gupta,Jaipur,Rajasthan
+18,Aadhya Mehta,Lucknow,Uttar Pradesh
+19,Diya Reddy,Kolkata,West Bengal
+20,Anika Singh,Bangalore,Karnataka
+21,Vivaan Verma,Delhi,Delhi
+22,Sai Iyer,Bangalore,Karnataka
+23,Aditya Iyer,Lucknow,Uttar Pradesh
+24,Ishita Singh,Kolkata,West Bengal
+25,Ishaan Rao,Jaipur,Rajasthan
+26,Vihaan Rao,Mumbai,Maharashtra
+27,Ananya Verma,Chennai,Tamil Nadu
+28,Aadhya Patel,Chennai,Tamil Nadu
+29,Aarav Gupta,Ahmedabad,Gujarat
+30,Sai Rao,Jaipur,Rajasthan
+31,Rohan Rao,Delhi,Delhi
+32,Reyansh Patel,Lucknow,Uttar Pradesh
+33,Sai Rao,Pune,Maharashtra
+34,Aarav Mehta,Jaipur,Rajasthan
+35,Pari Sharma,Pune,Maharashtra
+36,Diya Gupta,Delhi,Delhi
+37,Vivaan Reddy,Hyderabad,Telangana
+38,Aditya Verma,Lucknow,Uttar Pradesh
+39,Aditya Rao,Ahmedabad,Gujarat
+40,Arjun Singh,Bangalore,Karnataka
+41,Sai Gupta,Jaipur,Rajasthan
+42,Ishita Iyer,Jaipur,Rajasthan
+43,Navya Reddy,Hyderabad,Telangana
+44,Saanvi Nair,Chennai,Tamil Nadu
+45,Anika Singh,Ahmedabad,Gujarat
+46,Krishna Reddy,Delhi,Delhi
+47,Ananya Sharma,Delhi,Delhi
+48,Navya Reddy,Lucknow,Uttar Pradesh
+49,Krishna Sharma,Lucknow,Uttar Pradesh
+50,Vivaan Reddy,Delhi,Delhi
+51,Vivaan Nair,Delhi,Delhi
+52,Anika Reddy,Delhi,Delhi
+53,Pari Reddy,Chennai,Tamil Nadu
+54,Arjun Mehta,Jaipur,Rajasthan
+55,Pari Reddy,Lucknow,Uttar Pradesh
+56,Aadhya Reddy,Ahmedabad,Gujarat
+57,Vihaan Iyer,Delhi,Delhi
+58,Aadhya Iyer,Pune,Maharashtra
+59,Vivaan Verma,Ahmedabad,Gujarat
+60,Saanvi Nair,Mumbai,Maharashtra
+61,Krishna Reddy,Delhi,Delhi
+62,Navya Singh,Hyderabad,Telangana
+63,Aadhya Patel,Bangalore,Karnataka
+64,Myra Reddy,Chennai,Tamil Nadu
+65,Myra Rao,Delhi,Delhi
+66,Vivaan Rao,Delhi,Delhi
+67,Aditya Reddy,Mumbai,Maharashtra
+68,Aadhya Singh,Bangalore,Karnataka
+69,Reyansh Iyer,Ahmedabad,Gujarat
+70,Sai Iyer,Mumbai,Maharashtra
+71,Saanvi Gupta,Mumbai,Maharashtra
+72,Rohan Iyer,Ahmedabad,Gujarat
+73,Pari Patel,Jaipur,Rajasthan
+74,Rohan Reddy,Hyderabad,Telangana
+75,Riya Rao,Mumbai,Maharashtra
+76,Ananya Sharma,Mumbai,Maharashtra
+77,Riya Singh,Mumbai,Maharashtra
+78,Anika Patel,Jaipur,Rajasthan
+79,Anika Verma,Mumbai,Maharashtra
+80,Aditya Mehta,Bangalore,Karnataka
+81,Krishna Iyer,Delhi,Delhi
+82,Riya Reddy,Delhi,Delhi
+83,Ishita Sharma,Lucknow,Uttar Pradesh
+84,Aditya Iyer,Lucknow,Uttar Pradesh
+85,Riya Rao,Lucknow,Uttar Pradesh
+86,Ishaan Reddy,Pune,Maharashtra
+87,Krishna Gupta,Pune,Maharashtra
+88,Arjun Gupta,Kolkata,West Bengal
+89,Ananya Verma,Ahmedabad,Gujarat
+90,Myra Mehta,Mumbai,Maharashtra
+91,Vihaan Verma,Lucknow,Uttar Pradesh
+92,Reyansh Rao,Jaipur,Rajasthan
+93,Arjun Nair,Chennai,Tamil Nadu
+94,Krishna Nair,Delhi,Delhi
+95,Sai Singh,Chennai,Tamil Nadu
+96,Rohan Mehta,Jaipur,Rajasthan
+97,Aarav Rao,Jaipur,Rajasthan
+98,Vihaan Patel,Chennai,Tamil Nadu
+99,Vihaan Verma,Chennai,Tamil Nadu
+100,Arjun Gupta,Jaipur,Rajasthan
+101,Ishita Reddy,Chennai,Tamil Nadu
+102,Reyansh Gupta,Pune,Maharashtra
+103,Pari Gupta,Jaipur,Rajasthan
+104,Aditya Iyer,Mumbai,Maharashtra
+105,Vivaan Sharma,Chennai,Tamil Nadu
+106,Arjun Gupta,Pune,Maharashtra
+107,Myra Rao,Bangalore,Karnataka
+108,Navya Sharma,Kolkata,West Bengal
+109,Aditya Patel,Delhi,Delhi
+110,Vivaan Nair,Jaipur,Rajasthan
+111,Navya Patel,Lucknow,Uttar Pradesh
+112,Arjun Sharma,Kolkata,West Bengal
+113,Diya Sharma,Chennai,Tamil Nadu
+114,Reyansh Reddy,Pune,Maharashtra
+115,Diya Rao,Delhi,Delhi
+116,Ishita Patel,Kolkata,West Bengal
+117,Sai Patel,Hyderabad,Telangana
+118,Aarav Patel,Kolkata,West Bengal
+119,Aadhya Reddy,Pune,Maharashtra
+120,Sai Verma,Chennai,Tamil Nadu
+121,Vivaan Singh,Kolkata,West Bengal
+122,Reyansh Singh,Hyderabad,Telangana
+123,Rohan Reddy,Pune,Maharashtra
+124,Aarav Reddy,Hyderabad,Telangana
+125,Ananya Gupta,Kolkata,West Bengal
+126,Ishaan Nair,Delhi,Delhi
+127,Saanvi Rao,Jaipur,Rajasthan
+128,Aarav Verma,Pune,Maharashtra
+129,Sai Mehta,Chennai,Tamil Nadu
+130,Vivaan Verma,Chennai,Tamil Nadu
+131,Aadhya Nair,Lucknow,Uttar Pradesh
+132,Aadhya Mehta,Pune,Maharashtra
+133,Vihaan Iyer,Jaipur,Rajasthan
+134,Reyansh Gupta,Lucknow,Uttar Pradesh
+135,Aadhya Sharma,Mumbai,Maharashtra
+136,Navya Reddy,Jaipur,Rajasthan
+137,Aadhya Verma,Pune,Maharashtra
+138,Ishita Nair,Pune,Maharashtra
+139,Rohan Rao,Delhi,Delhi
+140,Aadhya Nair,Chennai,Tamil Nadu
+141,Rohan Rao,Kolkata,West Bengal
+142,Reyansh Iyer,Bangalore,Karnataka
+143,Sai Mehta,Kolkata,West Bengal
+144,Rohan Iyer,Lucknow,Uttar Pradesh
+145,Aarav Gupta,Jaipur,Rajasthan
+146,Reyansh Iyer,Chennai,Tamil Nadu
+147,Ishita Nair,Lucknow,Uttar Pradesh
+148,Myra Singh,Ahmedabad,Gujarat
+149,Anika Singh,Hyderabad,Telangana
+150,Aditya Gupta,Bangalore,Karnataka
+151,Ishita Nair,Jaipur,Rajasthan
+152,Krishna Gupta,Delhi,Delhi
+153,Reyansh Patel,Hyderabad,Telangana
+154,Vivaan Reddy,Mumbai,Maharashtra
+155,Ishita Verma,Ahmedabad,Gujarat
+156,Aadhya Mehta,Ahmedabad,Gujarat
+157,Saanvi Singh,Hyderabad,Telangana
+158,Krishna Patel,Kolkata,West Bengal
+159,Vihaan Iyer,Mumbai,Maharashtra
+160,Sai Rao,Hyderabad,Telangana
+161,Vivaan Rao,Ahmedabad,Gujarat
+162,Vihaan Singh,Hyderabad,Telangana
+163,Myra Rao,Bangalore,Karnataka
+164,Ishita Nair,Jaipur,Rajasthan
+165,Ishita Rao,Ahmedabad,Gujarat
+166,Navya Singh,Kolkata,West Bengal
+167,Pari Singh,Bangalore,Karnataka
+168,Krishna Gupta,Chennai,Tamil Nadu
+169,Pari Reddy,Jaipur,Rajasthan
+170,Myra Verma,Chennai,Tamil Nadu
+171,Krishna Gupta,Chennai,Tamil Nadu
+172,Ananya Rao,Pune,Maharashtra
+173,Arjun Patel,Delhi,Delhi
+174,Saanvi Patel,Hyderabad,Telangana
+175,Aditya Iyer,Hyderabad,Telangana
+176,Ananya Rao,Kolkata,West Bengal
+177,Aadhya Sharma,Ahmedabad,Gujarat
+178,Aadhya Iyer,Hyderabad,Telangana
+179,Aarav Mehta,Lucknow,Uttar Pradesh
+180,Pari Sharma,Kolkata,West Bengal
+181,Rohan Iyer,Pune,Maharashtra
+182,Navya Rao,Kolkata,West Bengal
+183,Krishna Singh,Lucknow,Uttar Pradesh
+184,Ishaan Iyer,Hyderabad,Telangana
+185,Aarav Iyer,Ahmedabad,Gujarat
+186,Saanvi Patel,Pune,Maharashtra
+187,Arjun Mehta,Ahmedabad,Gujarat
+188,Aarav Iyer,Jaipur,Rajasthan
+189,Riya Sharma,Lucknow,Uttar Pradesh
+190,Aadhya Patel,Delhi,Delhi
+191,Sai Sharma,Ahmedabad,Gujarat
+192,Saanvi Nair,Chennai,Tamil Nadu
+193,Myra Nair,Hyderabad,Telangana
+194,Saanvi Gupta,Pune,Maharashtra
+195,Ishaan Verma,Kolkata,West Bengal
+196,Aarav Rao,Ahmedabad,Gujarat
+197,Diya Reddy,Mumbai,Maharashtra
+198,Vivaan Sharma,Delhi,Delhi
+199,Reyansh Sharma,Hyderabad,Telangana
+200,Arjun Reddy,Lucknow,Uttar Pradesh
+201,Pari Verma,Bangalore,Karnataka
+202,Reyansh Singh,Lucknow,Uttar Pradesh
+203,Diya Patel,Chennai,Tamil Nadu
+204,Ishita Verma,Lucknow,Uttar Pradesh
+205,Rohan Verma,Bangalore,Karnataka
+206,Aarav Gupta,Lucknow,Uttar Pradesh
+207,Saanvi Iyer,Lucknow,Uttar Pradesh
+208,Aditya Mehta,Hyderabad,Telangana
+209,Vihaan Gupta,Hyderabad,Telangana
+210,Vihaan Mehta,Lucknow,Uttar Pradesh
+211,Diya Rao,Mumbai,Maharashtra
+212,Diya Verma,Kolkata,West Bengal
+213,Ananya Sharma,Jaipur,Rajasthan
+214,Pari Verma,Kolkata,West Bengal
+215,Diya Singh,Kolkata,West Bengal
+216,Aadhya Patel,Bangalore,Karnataka
+217,Ishaan Mehta,Jaipur,Rajasthan
+218,Pari Singh,Jaipur,Rajasthan
+219,Riya Gupta,Kolkata,West Bengal
+220,Krishna Verma,Pune,Maharashtra
+221,Myra Reddy,Chennai,Tamil Nadu
+222,Riya Mehta,Ahmedabad,Gujarat
+223,Ananya Sharma,Kolkata,West Bengal
+224,Ananya Patel,Ahmedabad,Gujarat
+225,Reyansh Nair,Ahmedabad,Gujarat
+226,Ananya Gupta,Chennai,Tamil Nadu
+227,Ishaan Rao,Lucknow,Uttar Pradesh
+228,Anika Reddy,Mumbai,Maharashtra
+229,Krishna Iyer,Delhi,Delhi
+230,Navya Reddy,Ahmedabad,Gujarat
+231,Pari Singh,Ahmedabad,Gujarat
+232,Aditya Gupta,Mumbai,Maharashtra
+233,Saanvi Reddy,Hyderabad,Telangana
+234,Riya Nair,Chennai,Tamil Nadu
+235,Navya Rao,Ahmedabad,Gujarat
+236,Aadhya Rao,Pune,Maharashtra
+237,Diya Singh,Pune,Maharashtra
+238,Rohan Gupta,Chennai,Tamil Nadu
+239,Vihaan Reddy,Hyderabad,Telangana
+240,Vihaan Rao,Pune,Maharashtra
+241,Reyansh Reddy,Bangalore,Karnataka
+242,Ishaan Mehta,Ahmedabad,Gujarat
+243,Ishita Gupta,Jaipur,Rajasthan
+244,Reyansh Gupta,Delhi,Delhi
+245,Diya Patel,Hyderabad,Telangana
+246,Aarav Rao,Chennai,Tamil Nadu
+247,Ishaan Sharma,Bangalore,Karnataka
+248,Navya Gupta,Mumbai,Maharashtra
+249,Pari Verma,Bangalore,Karnataka
+250,Riya Gupta,Mumbai,Maharashtra
+251,Pari Singh,Ahmedabad,Gujarat
+252,Sai Sharma,Pune,Maharashtra
+253,Pari Verma,Chennai,Tamil Nadu
+254,Saanvi Singh,Delhi,Delhi
+255,Riya Sharma,Delhi,Delhi
+256,Arjun Mehta,Bangalore,Karnataka
+257,Aditya Reddy,Chennai,Tamil Nadu
+258,Navya Iyer,Delhi,Delhi
+259,Ishita Mehta,Lucknow,Uttar Pradesh
+260,Anika Iyer,Hyderabad,Telangana
+261,Myra Gupta,Ahmedabad,Gujarat
+262,Aadhya Gupta,Lucknow,Uttar Pradesh
+263,Ishita Sharma,Lucknow,Uttar Pradesh
+264,Vihaan Reddy,Lucknow,Uttar Pradesh
+265,Ishaan Verma,Hyderabad,Telangana
+266,Krishna Patel,Bangalore,Karnataka
+267,Aditya Patel,Jaipur,Rajasthan
+268,Aadhya Singh,Mumbai,Maharashtra
+269,Pari Gupta,Lucknow,Uttar Pradesh
+270,Krishna Gupta,Mumbai,Maharashtra
+271,Myra Verma,Chennai,Tamil Nadu
+272,Ishaan Mehta,Hyderabad,Telangana
+273,Aadhya Verma,Hyderabad,Telangana
+274,Krishna Patel,Jaipur,Rajasthan
+275,Arjun Verma,Chennai,Tamil Nadu
+276,Sai Gupta,Mumbai,Maharashtra
+277,Riya Gupta,Lucknow,Uttar Pradesh
+278,Vihaan Singh,Ahmedabad,Gujarat
+279,Saanvi Gupta,Chennai,Tamil Nadu
+280,Navya Singh,Jaipur,Rajasthan
+281,Aditya Mehta,Ahmedabad,Gujarat
+282,Aadhya Nair,Mumbai,Maharashtra
+283,Ishaan Sharma,Lucknow,Uttar Pradesh
+284,Krishna Mehta,Delhi,Delhi
+285,Aarav Gupta,Lucknow,Uttar Pradesh
+286,Vivaan Patel,Lucknow,Uttar Pradesh
+287,Anika Singh,Ahmedabad,Gujarat
+288,Sai Mehta,Chennai,Tamil Nadu
+289,Pari Verma,Kolkata,West Bengal
+290,Diya Iyer,Ahmedabad,Gujarat
+291,Ananya Verma,Pune,Maharashtra
+292,Ananya Iyer,Bangalore,Karnataka
+293,Rohan Iyer,Ahmedabad,Gujarat
+294,Vivaan Singh,Jaipur,Rajasthan
+295,Ananya Gupta,Delhi,Delhi
+296,Vihaan Iyer,Pune,Maharashtra
+297,Aarav Rao,Jaipur,Rajasthan
+298,Aadhya Sharma,Ahmedabad,Gujarat
+299,Anika Nair,Hyderabad,Telangana
+300,Pari Singh,Lucknow,Uttar Pradesh
+301,Reyansh Gupta,Mumbai,Maharashtra
+302,Arjun Gupta,Jaipur,Rajasthan
+303,Pari Verma,Ahmedabad,Gujarat
+304,Ishita Reddy,Mumbai,Maharashtra
+305,Rohan Rao,Bangalore,Karnataka
+306,Navya Iyer,Mumbai,Maharashtra
+307,Krishna Verma,Delhi,Delhi
+308,Vihaan Patel,Ahmedabad,Gujarat
+309,Rohan Rao,Ahmedabad,Gujarat
+310,Aadhya Singh,Chennai,Tamil Nadu
+311,Krishna Singh,Ahmedabad,Gujarat
+312,Arjun Iyer,Jaipur,Rajasthan
+313,Ishita Rao,Hyderabad,Telangana
+314,Aditya Gupta,Bangalore,Karnataka
+315,Ananya Rao,Kolkata,West Bengal
+316,Aarav Gupta,Chennai,Tamil Nadu
+317,Riya Mehta,Chennai,Tamil Nadu
+318,Arjun Singh,Ahmedabad,Gujarat
+319,Pari Nair,Jaipur,Rajasthan
+320,Navya Rao,Pune,Maharashtra
+321,Myra Nair,Kolkata,West Bengal
+322,Krishna Mehta,Hyderabad,Telangana
+323,Krishna Iyer,Kolkata,West Bengal
+324,Ananya Singh,Mumbai,Maharashtra
+325,Saanvi Patel,Kolkata,West Bengal
+326,Vivaan Patel,Ahmedabad,Gujarat
+327,Riya Nair,Jaipur,Rajasthan
+328,Myra Verma,Delhi,Delhi
+329,Myra Sharma,Jaipur,Rajasthan
+330,Aadhya Patel,Bangalore,Karnataka
+331,Pari Gupta,Delhi,Delhi
+332,Ishita Iyer,Pune,Maharashtra
+333,Ananya Rao,Delhi,Delhi
+334,Ananya Singh,Kolkata,West Bengal
+335,Vivaan Mehta,Jaipur,Rajasthan
+336,Krishna Gupta,Delhi,Delhi
+337,Aditya Iyer,Hyderabad,Telangana
+338,Vihaan Singh,Delhi,Delhi
+339,Rohan Sharma,Bangalore,Karnataka
+340,Ananya Sharma,Mumbai,Maharashtra
+341,Diya Nair,Chennai,Tamil Nadu
+342,Arjun Reddy,Kolkata,West Bengal
+343,Aadhya Mehta,Jaipur,Rajasthan
+344,Sai Patel,Bangalore,Karnataka
+345,Ishita Iyer,Delhi,Delhi
+346,Krishna Singh,Lucknow,Uttar Pradesh
+347,Arjun Reddy,Lucknow,Uttar Pradesh
+348,Ishaan Singh,Ahmedabad,Gujarat
+349,Aarav Singh,Chennai,Tamil Nadu
+350,Navya Patel,Chennai,Tamil Nadu
+351,Myra Nair,Delhi,Delhi
+352,Rohan Iyer,Lucknow,Uttar Pradesh
+353,Myra Gupta,Chennai,Tamil Nadu
+354,Saanvi Singh,Hyderabad,Telangana
+355,Krishna Iyer,Delhi,Delhi
+356,Diya Mehta,Lucknow,Uttar Pradesh
+357,Rohan Sharma,Chennai,Tamil Nadu
+358,Ishaan Sharma,Kolkata,West Bengal
+359,Vivaan Mehta,Lucknow,Uttar Pradesh
+360,Rohan Reddy,Ahmedabad,Gujarat
+361,Diya Reddy,Lucknow,Uttar Pradesh
+362,Ishita Gupta,Hyderabad,Telangana
+363,Vihaan Sharma,Bangalore,Karnataka
+364,Myra Sharma,Chennai,Tamil Nadu
+365,Diya Patel,Lucknow,Uttar Pradesh
+366,Rohan Nair,Delhi,Delhi
+367,Sai Reddy,Kolkata,West Bengal
+368,Navya Nair,Bangalore,Karnataka
+369,Anika Gupta,Jaipur,Rajasthan
+370,Ishaan Singh,Bangalore,Karnataka
+371,Ananya Verma,Chennai,Tamil Nadu
+372,Aditya Patel,Ahmedabad,Gujarat
+373,Saanvi Rao,Hyderabad,Telangana
+374,Aditya Iyer,Pune,Maharashtra
+375,Ishaan Rao,Mumbai,Maharashtra
+376,Myra Nair,Delhi,Delhi
+377,Riya Iyer,Chennai,Tamil Nadu
+378,Vihaan Reddy,Pune,Maharashtra
+379,Aarav Mehta,Ahmedabad,Gujarat
+380,Ananya Mehta,Jaipur,Rajasthan
+381,Aditya Singh,Hyderabad,Telangana
+382,Aadhya Verma,Chennai,Tamil Nadu
+383,Vivaan Sharma,Bangalore,Karnataka
+384,Pari Verma,Chennai,Tamil Nadu
+385,Krishna Rao,Delhi,Delhi
+386,Saanvi Singh,Bangalore,Karnataka
+387,Navya Iyer,Pune,Maharashtra
+388,Arjun Iyer,Lucknow,Uttar Pradesh
+389,Pari Mehta,Delhi,Delhi
+390,Ishaan Sharma,Kolkata,West Bengal
+391,Reyansh Singh,Pune,Maharashtra
+392,Krishna Nair,Ahmedabad,Gujarat
+393,Diya Rao,Delhi,Delhi
+394,Vivaan Iyer,Pune,Maharashtra
+395,Reyansh Verma,Chennai,Tamil Nadu
+396,Aditya Reddy,Ahmedabad,Gujarat
+397,Aarav Sharma,Lucknow,Uttar Pradesh
+398,Krishna Patel,Pune,Maharashtra
+399,Reyansh Verma,Lucknow,Uttar Pradesh
+400,Reyansh Mehta,Jaipur,Rajasthan

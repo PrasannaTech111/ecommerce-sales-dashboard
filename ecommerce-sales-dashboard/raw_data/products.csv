@@ -1,0 +1,40 @@
+product_id,product_name,category,unit_price
+1,Wireless Earbuds,Electronics,3251.22
+2,Smartphone Case,Electronics,271.3
+3,Bluetooth Speaker,Electronics,1483.89
+4,Power Bank,Electronics,1232.57
+5,USB Cable,Electronics,3721.89
+6,Laptop Stand,Electronics,3431.99
+7,Webcam,Electronics,4477.07
+8,Smartwatch,Electronics,571.65
+9,Cotton T-Shirt,Clothing,2196.32
+10,Denim Jeans,Clothing,294.52
+11,Formal Shirt,Clothing,1210.39
+12,Hoodie,Clothing,2600.97
+13,Kurta,Clothing,278.7
+14,Saree,Clothing,1114.36
+15,Jacket,Clothing,3301.94
+16,Sneakers,Clothing,2792.97
+17,Non-Stick Pan,Home & Kitchen,1219.14
+18,Steel Water Bottle,Home & Kitchen,3007.94
+19,Mixer Grinder,Home & Kitchen,4075.74
+20,Table Lamp,Home & Kitchen,181.52
+21,Storage Box,Home & Kitchen,4058.22
+22,Cushion Cover,Home & Kitchen,3535.98
+23,Wall Clock,Home & Kitchen,1800.22
+24,Face Wash,Beauty,904.08
+25,Moisturizer,Beauty,4792.48
+26,Lipstick,Beauty,1782.48
+27,Hair Oil,Beauty,599.82
+28,Sunscreen,Beauty,619.07
+29,Perfume,Beauty,4260.35
+30,Yoga Mat,Sports,3078.07
+31,Cricket Bat,Sports,4064.57
+32,Football,Sports,3689.2
+33,Dumbbell Set,Sports,2750.71
+34,Running Shoes,Sports,4869.61
+35,Fiction Novel,Books,1985.89
+36,Self-Help Book,Books,2827.4
+37,Cookbook,Books,4172.61
+38,Children's Storybook,Books,3149.82
+39,Biography,Books,4329.28
